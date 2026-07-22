@@ -1,0 +1,31 @@
+{
+  "name": "weather-data-scraper",
+  "version": "1.0.0",
+  "description": "Robust weather data scraper using Playwright, TypeScript, and Zod",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "scraping",
+    "playwright",
+    "typescript",
+    "zod",
+    "weather"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.49.1",
+    "user-agents": "^1.1.415",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/user-agents": "^1.0.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
